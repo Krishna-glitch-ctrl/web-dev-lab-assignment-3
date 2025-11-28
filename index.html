@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio — Krishna</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="site-title">My Portfolio</h1>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="about" class="hero section --fade-in">
+    <div class="hero-content">
+      <h2 class="greeting">Hello! My name is <span class="highlight">Krishna</span></h2>
+      <h3 class="role animated-role">Full Stack Developer</h3>
+      <p class="intro">
+        I am learning web development and this is my first portfolio website. I build responsive and accessible web pages.
+      </p>
+      <a class="btn" href="#projects">View Projects</a>
+    </div>
+
+    <div class="hero-photo">
+      <img src="profile.jpg" alt="Krishna — profile photo" class="profile">
+    </div>
+  </section>
+
+  <section id="skills" class="section --slide-up">
+    <h2 class="section-title">My Skills</h2>
+
+    <div class="skills-grid" role="list">
+      <div class="skill-card" role="listitem">
+        <h4>HTML</h4><p>Beginner</p>
+      </div>
+      <div class="skill-card" role="listitem">
+        <h4>CSS</h4><p>Beginner</p>
+      </div>
+      <div class="skill-card" role="listitem">
+        <h4>JavaScript</h4><p>Learning</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section --fade-in">
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="projects-grid">
+      <a class="project-link" href="basic-html" target="_blank" rel="noopener">
+        <article class="project-card">
+          <h3>Basic HTML</h3>
+          <p>A one-page example showing basic HTML structure.</p>
+          <button class="btn small">Open</button>
+        </article>
+      </a>
+
+      <a class="project-link" href="basic-css" target="_blank" rel="noopener">
+        <article class="project-card">
+          <h3>Basic CSS</h3>
+          <p>A one-page demo showing how CSS works with a button alert.</p>
+          <button class="btn small">Open</button>
+        </article>
+      </a>
+    </div>
+  </section>
+
+  <section id="contact" class="section --slide-up">
+    <h2 class="section-title">Contact Me</h2>
+
+    <form class="contact-form" action="#" method="post">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" placeholder="Enter Your Name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="4" placeholder="Enter your message" required></textarea>
+
+      <button type="submit" class="btn">Send</button>
+    </form>
+  </section>
+
+  <footer class="site-footer">
+    <p>© 2025 Krishna | <a href="#top">Back to Top ↑</a></p>
+  </footer>
+
+</body>
+</html>
